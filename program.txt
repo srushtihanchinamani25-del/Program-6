@@ -1,1 +1,2 @@
 This is my main project
+This is a new feature
